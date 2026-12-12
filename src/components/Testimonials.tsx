@@ -1,5 +1,6 @@
 import { useState } from "react"
 import { levelLabel, testimonials, type StudyLevel, type Testimonial } from "../data"
+import { DriveFrame, PlayButton } from "./DrivePlayer"
 
 const filters: { id: "all" | StudyLevel; label: string }[] = [
   { id: "all", label: "All videos" },
@@ -23,35 +24,17 @@ function GalleryCard({
   return (
     <figure className="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-line">
       {playing ? (
-        <video
-          className="aspect-video w-full bg-navy object-contain"
-          controls
-          autoPlay
-          playsInline
-          preload="none"
-          poster={poster}
-          src={`/media/${item.file}`}
-        >
-          <p>
-            {item.speakers} of {item.school}. Your browser could not play this recording.
-          </p>
-        </video>
+        <DriveFrame
+          file={item.file}
+          title={`Video from ${item.speakers}, ${item.school}`}
+          className="aspect-video w-full bg-navy"
+        />
       ) : (
-        <button
-          type="button"
-          onClick={() => onPlay(item.id)}
-          className="group relative block w-full cursor-pointer"
-          aria-label={`Play video from ${item.speakers}, ${item.school}`}
-        >
-          <img src={poster} alt="" className="aspect-video w-full object-cover" />
-          <span className="absolute inset-0 flex items-center justify-center bg-navy/15 transition group-hover:bg-navy/25">
-            <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-white text-navy shadow-md">
-              <svg viewBox="0 0 24 24" className="h-6 w-6 translate-x-0.5" aria-hidden="true">
-                <path fill="currentColor" d="M8 5.5v13l11-6.5-11-6.5z" />
-              </svg>
-            </span>
-          </span>
-        </button>
+        <PlayButton
+          poster={poster}
+          onPlay={() => onPlay(item.id)}
+          label={`Play video from ${item.speakers}, ${item.school}`}
+        />
       )}
       <figcaption className="flex items-start gap-3 px-4 py-4">
         {item.seal ? (
