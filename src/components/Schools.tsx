@@ -18,7 +18,7 @@ export function Schools({ onShowStudies }: { onShowStudies: (school: string) => 
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
         <p className="text-sm font-semibold tracking-[0.16em] text-primary uppercase">Who uses the laboratory</p>
         <h2 className="mt-3 max-w-3xl font-display text-4xl font-semibold text-navy sm:text-5xl">
-          Schools and universities already at the bench
+          Schools and universities already in the laboratory
         </h2>
         <p className="mt-4 max-w-3xl text-lg text-muted">
           The laboratory is a working shared facility. These are the institutions whose learners and
