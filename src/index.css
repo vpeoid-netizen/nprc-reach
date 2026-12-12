@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "EB Garamond", Georgia, "Times New Roman", serif;
+  --color-ink: #0e1a2b;
+  --color-navy: #08243f;
+  --color-navy-soft: #12365c;
+  --color-primary: #1a4f8b;
+  --color-primary-bright: #1d5fbf;
+  --color-mist: #f4f8fc;
+  --color-line: #d5e2f0;
+  --color-muted: #3d5168;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--color-mist);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #c5daf5;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary-bright);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+@keyframes logo-cloud-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.logo-cloud-track {
+  animation: logo-cloud-marquee 48s linear infinite;
+}
+
+.logo-cloud-mask:hover .logo-cloud-track,
+.logo-cloud-mask:focus-within .logo-cloud-track {
+  animation-play-state: paused;
+}
+
+@keyframes feed-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.feed-progress {
+  width: 100%;
+  transform-origin: left center;
+  animation: feed-progress 10s linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-cloud-track {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    max-width: 72rem;
+  }
+
+  .logo-cloud-track [aria-hidden="true"] {
+    display: none;
+  }
+
+  .logo-cloud-mask {
+    mask-image: none;
+  }
+
+  .feed-progress {
+    animation: none;
+    transform: scaleX(1);
+  }
+}

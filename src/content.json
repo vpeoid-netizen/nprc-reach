@@ -1,0 +1,961 @@
+{
+  "schools": [
+    {
+      "id": "basud-nhs",
+      "name": "Basud National High School",
+      "level": "secondary",
+      "province": "Camarines Norte",
+      "place": "Basud",
+      "seal": "/seals/basud-nhs.png",
+      "studies": 1
+    },
+    {
+      "id": "vinzons-phs",
+      "name": "Vinzons Pilot High School",
+      "level": "secondary",
+      "province": "Camarines Norte",
+      "place": "Vinzons",
+      "seal": "/seals/vinzons-phs.png",
+      "studies": 2
+    },
+    {
+      "id": "daraga-nhs",
+      "name": "Daraga National High School",
+      "level": "secondary",
+      "province": "Albay",
+      "place": "Daraga",
+      "seal": "/seals/daraga-nhs.png",
+      "studies": 7
+    },
+    {
+      "id": "saban-nhs",
+      "name": "Saban National High School",
+      "level": "secondary",
+      "province": "Albay",
+      "place": "Oas",
+      "seal": "/seals/saban-nhs.png",
+      "studies": 2
+    },
+    {
+      "id": "legazpi-cshs",
+      "name": "Legazpi City Science High School",
+      "level": "secondary",
+      "province": "Albay",
+      "place": "Legazpi City",
+      "seal": "/seals/legazpi-cshs.png",
+      "studies": 3
+    },
+    {
+      "id": "nabua-nhs",
+      "name": "Nabua National High School",
+      "level": "secondary",
+      "province": "Camarines Sur",
+      "place": "Nabua",
+      "seal": "/seals/nabua-nhs.png",
+      "studies": 4
+    },
+    {
+      "id": "goa-shs",
+      "name": "Goa Science High School",
+      "level": "secondary",
+      "province": "Camarines Sur",
+      "place": "Goa",
+      "seal": null,
+      "studies": 1
+    },
+    {
+      "id": "ligao-nhs",
+      "name": "Ligao National High School",
+      "level": "secondary",
+      "province": "Albay",
+      "place": "Ligao",
+      "seal": null,
+      "studies": 1
+    },
+    {
+      "id": "morms",
+      "name": "Marcial O. Ranola Memorial School",
+      "level": "secondary",
+      "province": "Albay",
+      "place": "Guinobatan",
+      "seal": null,
+      "studies": 2
+    },
+    {
+      "id": "naga-cshs",
+      "name": "Naga City Science High School",
+      "level": "secondary",
+      "province": "Camarines Sur",
+      "place": "Naga City",
+      "seal": null,
+      "studies": 2
+    },
+    {
+      "id": "pshs-brc",
+      "name": "Philippine Science High School – Bicol Region Campus",
+      "level": "secondary",
+      "province": "Camarines Sur",
+      "place": "Goa",
+      "seal": null,
+      "studies": 5
+    },
+    {
+      "id": "san-rafael-nhs",
+      "name": "San Rafael National High School",
+      "level": "secondary",
+      "province": null,
+      "place": null,
+      "seal": null,
+      "studies": 21
+    },
+    {
+      "id": "ateneo-naga",
+      "name": "Ateneo de Naga University",
+      "level": "higher",
+      "province": "Camarines Sur",
+      "place": "Naga City",
+      "seal": "/seals/ateneo-naga.png",
+      "studies": 0
+    },
+    {
+      "id": "bicol-university",
+      "name": "Bicol University",
+      "level": "higher",
+      "province": "Albay",
+      "place": "Legazpi City",
+      "seal": "/seals/bicol-university.png",
+      "studies": 0
+    },
+    {
+      "id": "parsu",
+      "name": "Partido State University",
+      "level": "higher",
+      "province": "Camarines Sur",
+      "place": "Goa",
+      "seal": "/seals/parsu.png",
+      "studies": 21
+    },
+    {
+      "id": "ncf",
+      "name": "Naga College Foundation",
+      "level": "higher",
+      "province": "Camarines Sur",
+      "place": "Naga City",
+      "seal": "/seals/ncf.png",
+      "studies": 1
+    },
+    {
+      "id": "amec",
+      "name": "Ago Medical and Education Center",
+      "level": "higher",
+      "province": "Albay",
+      "place": "Legazpi City",
+      "seal": "/seals/amec.png",
+      "studies": 1
+    },
+    {
+      "id": "cbsua",
+      "name": "Central Bicol State University of Agriculture",
+      "level": "higher",
+      "province": "Camarines Sur",
+      "place": "Pili",
+      "seal": null,
+      "studies": 4
+    },
+    {
+      "id": "dlsu",
+      "name": "De La Salle University",
+      "level": "higher",
+      "province": null,
+      "place": "Manila",
+      "seal": null,
+      "studies": 1
+    },
+    {
+      "id": "unc",
+      "name": "University of Nueva Caceres",
+      "level": "higher",
+      "province": "Camarines Sur",
+      "place": "Naga City",
+      "seal": null,
+      "studies": 1
+    }
+  ],
+  "studies": [
+    {
+      "id": "s001",
+      "title": "PhytoCavo: Bio-fungicidal Properties of Chitosan and Aloe Vera Against Phytophthora spp. In Queen Formosa Pineapple",
+      "investigators": "Janus Patrick Romano",
+      "school": "Basud National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s002",
+      "title": "Phytochemical and Electrochemical Characterization of Pako (Diplazium esculentum) Extracts of Sustainable Bio-battery Development",
+      "investigators": "Hannah Mae Cardel",
+      "school": "Daraga National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s003",
+      "title": "Garlic Peel Extract as A Natural Protector: Enhancing Drought Tolerance in Corn (Zea mays)",
+      "investigators": "Justin Jared Beria, Joshua J. Despi, Nicko Ed Madraso",
+      "school": "Daraga National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s004",
+      "title": "Antimicrobial Potential of Santan (Ixora finlaysonia) Leaf Extract Concentration Against Streptococcus pygenes",
+      "investigators": "Keisha Vinesse Abogado",
+      "school": "Daraga National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s005",
+      "title": "Analyzing the Antibacterial Properties of Malatibig (Ficus congesta) Extract Against Staphylococcus aureus",
+      "investigators": "Kurt Trinanes",
+      "school": "Daraga National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s006",
+      "title": "Evaluating the Antibacterial Effect of Pineapple Crown (Annanas comosus)",
+      "investigators": "Marishka Anave",
+      "school": "Daraga National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s007",
+      "title": "Evaluation of Buyo (Piper betle) Leaf Extract as a Green Rust Inhibitor for Mild Steel in Sodium Chloride Solution",
+      "investigators": "Princess Angel A. Virtucio, Nathan James Xavier P. Granatin, Niña Jasmine P. Lopez, Izaiah Joei M. Medallada, Juliana Khlue M. Ludovice",
+      "school": "Daraga National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s008",
+      "title": "Antimicrobial Efficacy And Phytochemical Analysis of Tibig(Ficus nota) Fruits Against Staphylococcus Aureus",
+      "investigators": "Stephanie Marie Marco",
+      "school": "Daraga National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s009",
+      "title": "Papaya(Carica papaya) Leaf Extract for Water Treatment: Evaluating Coagulation Efficacy and Alkaloid Presence in Treated Water",
+      "investigators": "Marian Gutierrez",
+      "school": "Goa Science High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s010",
+      "title": "Anti- Angiogenic Activity of Ethanolic Extract of Avocado Seed (Persea ameicana) in Chick Chorioallantoic Membrane (CAM) Assay",
+      "investigators": "Angel Bermas",
+      "school": "Legazpi City Science High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s011",
+      "title": "Anti- Angiogenic Effects of Water and Ethanol Extracts of Cassava (Manihot esculenta crantz) Using the Chick Chorioallantoic Membrane (CAM) Assay",
+      "investigators": "Jamila Danna Villafuerte",
+      "school": "Legazpi City Science High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s012",
+      "title": "In Vitro Antithrombotic And Hypocholesterolemic Properties of Isolated Mycosterols from Hexagonia Hydnoides Ethanolic Extract",
+      "investigators": "Miguel Nicolai Esplago",
+      "school": "Legazpi City Science High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s013",
+      "title": "Synergistic Antibacterial Effects of Molave and Guava Co- extracts Against Wound",
+      "investigators": "Syla Mae R. Alidio",
+      "school": "Ligao National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s014",
+      "title": "In Vitro Antibacterial Efficacy and Phytochemical Screening of Pako Fern (Diplazium esclentom) Leaf Extracts Against Pseudomonas aeruginosa",
+      "investigators": "Linsay Paliza",
+      "school": "Marcial O. Ranola Memorial School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s015",
+      "title": "Phytochemical Screening and Antioxidant Activity of the Crude Ethanol Extract of Kadlum (Pogostemon cablin) Leaves",
+      "investigators": "Ma. Angelica Loraez",
+      "school": "Marcial O. Ranola Memorial School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s016",
+      "title": "Formulation of Philippine Oregano (Coleus amboinicus) Extract-Infused Amorphous Hydrogel for Thermal Burn Wounds and Its Comparative Evaluation of Physical and Organoleptic Properties to Silver Sulfadiazine",
+      "investigators": "Danica Cyrah Gastilo Red",
+      "school": "Nabua National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s017",
+      "title": "Antibacterial Efficacy of Unripe Papaya (Carica papaya L.) Seed Extract in a Liquid Hand Wash Formulation against Escherichia coli and Staphylococcus aureus",
+      "investigators": "Hazel France Abinal",
+      "school": "Nabua National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s018",
+      "title": "Evaluation of Rambutan (Nephelium lappaceum var. Lappaceum) Leaf Extract-In fused Hydrogel Wound Dressing Against Staphylococcus aureus",
+      "investigators": "Julian Miguel Olivares",
+      "school": "Nabua National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s019",
+      "title": "Evaluation of Pectin-Starch Crosslinked with Sodium Trimetaphosphate Biodegradable Hydrogels for Soil Moisture Retention in Sandy Clay Soils",
+      "investigators": "Krezia Rebulado, Ralph Dominic A. Filio",
+      "school": "Nabua National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s020",
+      "title": "Catechin-Enhanced Black Rice (Oryza sativa L.) Extracts as Staining Solution For Bacteria",
+      "investigators": "Prince Cornell A. Alforte",
+      "school": "Naga City Science High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s021",
+      "title": "Hydroxypatite and Anthocyanin from Food By Products for Enhanced pH-Responsive Bioplastic Film",
+      "investigators": "Roger Wayne Apostol",
+      "school": "Naga City Science High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s022",
+      "title": "In Silico and In-Vivo Investigation of α-amylase Inhibition Activity of Jasminum sambac (sampaguita) Ethanolic extract",
+      "investigators": "Akeela Lynn Ante, Majella Angel D. Dulay, Jhazlyn V. Niebres",
+      "school": "Philippine Science High School – Bicol Region Campus",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s023",
+      "title": "Probing of Flavonoids in Tabgon (Ficus variegata) fruit and Evaluating its Potential to lower Blood Pressure",
+      "investigators": "Arlee Bare",
+      "school": "Philippine Science High School – Bicol Region Campus",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s024",
+      "title": "Evaluating the Anti-Angiogenic Activity of Bambusa blumeana (kawayang Tinik) Leaves Extract Vis Duck Chorioallontic Membrane (CAM) Assay",
+      "investigators": "Gianne Carla Marie Naceno",
+      "school": "Philippine Science High School – Bicol Region Campus",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s025",
+      "title": "Assessment of the Metal Chelation Capacity of Phenolic Compounds from Pontederia Crassipes Leaf Extracts on Copper, Iron , and Zinc from Mining Runoffs",
+      "investigators": "Heleina Lim",
+      "school": "Philippine Science High School – Bicol Region Campus",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s026",
+      "title": "Anti-Angiogenic effect of Ficus variegata on Secondary Angiogenesis in Duck Embryos",
+      "investigators": "Lorvi Pagorogon, Isha Lowie D. Begino",
+      "school": "Philippine Science High School – Bicol Region Campus",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s027",
+      "title": "Ethanolic Extract of Oregano (Oreganum vulgare) & Lemon Grass (Cymbopogon citratus) Against German Cockroach (Blatella germanica)",
+      "investigators": "Rhealone Caingcoy",
+      "school": "Saban National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s028",
+      "title": "Anti Bacterial Activity of Lipote (Syzygium polycephaloids) and Bayawas (Psidium guajava) Leaf Ethanolic Extract Hand Sanitizer Against Staphylococcus Aureus",
+      "investigators": "Rhealone Caingcoy",
+      "school": "Saban National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s029",
+      "title": "Antifungal Activity of Pineapple (Ananas comosus) and Calamansi (Citrus marocarpa) Peel Extracts Against Candida tropicalis",
+      "investigators": "Aloysius Madis",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s030",
+      "title": "Cotton Fruit (Sandoricum koetjape) Bark as a Natural Remedy. Unlocking its Antibacterial Potential against Staphylococcus aureus",
+      "investigators": "Anthon Jayde Abejero",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s031",
+      "title": "Antibacterial Activity of Combined Ethanolic Extracts of Neem (Azaclirachta indica) and Tambis (Syzygium aqueum (Burn.f.) Alston) Leaves Against Staphylococcus aureus, Escherichia coli, and Bacillus subtilis Using the Disk Diffusion Method",
+      "investigators": "Aser Parone",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s032",
+      "title": "Nanocoagulant for Simultaneous Turbidity and Bacterial Load Reduction",
+      "investigators": "Camille Pancilles, Ysabella Chloe B. Belardo, Mike Angelo M. Odiamar, Precious Ann O. Pahingalo, Alicia Shaima A. Vale",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s033",
+      "title": "Pesticidal Activity of Black Bean (Phaseolus vulgaris) Extract Against Rice Weevil (Sitophilus oryzae)",
+      "investigators": "Candice Jayne Batalla, Jhaino P. Beato, Joshua M. Pilao, Antonio Angelo P. Salapare",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s034",
+      "title": "Antibacterial and Anti-Biofilm Activity of Hagnaya (Stenochlaena palustris) Leaf Extract Against Staphylococcus Aureus and Escherichia coli",
+      "investigators": "Cassandra Jane Rosero, Mark Anthony Mimay, Sarah Jane Cledera, Aleyah L. Sapad",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s035",
+      "title": "Inhibitory Effects of Golden Chain Tree (Laburnum anagyroides) Against Leptospira interrogans",
+      "investigators": "Elaine D. Sol",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s036",
+      "title": "Cosmetic Potential Of Dragon Fruit (Hylocereus polyrhizus) Peel and Lip Balm Production",
+      "investigators": "Jamiro Malonzo",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s037",
+      "title": "In Vitro Antibacterial Activity of Different Concentrations of Yellow Wood Sorrel (Oxalis cornianlata) Extract Formulation Against Serratia marcescens",
+      "investigators": "Jana-Marie Valerie Kuan, Francis Gabriel Dacatimbang",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s038",
+      "title": "Formulation and Physicochemical Characterization of An Akapulko (Senna alata) Leaf Extract-Infused Sodium Alginate Hydrogel Matrix",
+      "investigators": "Jhanna May S. Romero, Raph Christopher Vargas",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s039",
+      "title": "Evaluation of the Anti-Angiogenic Potential of Blood Berry (Ivina humilis) Leaf Extract through Duck Egg and In-silico Testing",
+      "investigators": "Jewell Andi B. Paco",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s040",
+      "title": "Antimicrobial Activity of Momordica charantia and Vocanga globosa Leaf Extracts as Lotion against Staphylococcus aureus, Escherichia coli, Pseudomonas aeruginosa, Aspergillus niger and Candida tropicalis",
+      "investigators": "Jhonly Beringuela",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s041",
+      "title": "Formulation of Hand Sanitizer Using Leaf of Igot (Syzygium polycephaloides) Against Escherichia coli",
+      "investigators": "Jillian Galvan, Sofia Beatriz Belza, Dennesse Louraine Mendoza",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s042",
+      "title": "Giant Swamp Taro (Cytosperma merkusii) extract as an Anti-Corrosion Coating Material",
+      "investigators": "Leslie Anne Armada",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s043",
+      "title": "Formulation of Anti-inflammatory Ointment from Garlic (Allium sativum) and Pansit-pansitan (Peperomia pellucida)",
+      "investigators": "Lhynn Lhara Moran",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s044",
+      "title": "Allelopathic Effects of Saramolla Grass (Ischaemum rugosum) Extract on the Germination & Early Growth of Rice (Oryza sativa) Seeds",
+      "investigators": "Princess Mae Jison",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s045",
+      "title": "Synthesis of Magnetic Bamboo (Bambusa vulgaris) Biochar with chitosan Bio-sponge for the Removal of Microplastic from Aqueous Solutions",
+      "investigators": "Rose Andrea B. Duran",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s046",
+      "title": "Antibacterial Evaluation Duhat (Syzgium cumini) Leaf Extract as Hand Sanitizer Against Staphylococcus Aureus",
+      "investigators": "Verna Aquino",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s047",
+      "title": "Gastrointestinal Infections: Efficacy of Madre de Cacao (Gliricidia sepium) Leaves Against Vibrio cholerae",
+      "investigators": "Yousef Theodore Aleksandr Davales",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s048",
+      "title": "Production of Food Packaging Using Chitosan and Lignocellulosic Corn Husk Fibers (Zea mays)",
+      "investigators": "Yuri C. Rodriguez",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s049",
+      "title": "Banana Peels and Corn Cobs as Bio-Charcoal",
+      "investigators": "Zeus Andre Dalangin",
+      "school": "San Rafael National High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s050",
+      "title": "Phytochemical Screening of Pomelo Peel (Citrus maxima) Extract as a Potential Numbing Cream",
+      "investigators": "Kathryn Elizabeth Violeta",
+      "school": "Vinzons Pilot High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s051",
+      "title": "Phytochemical Screening and Antibacterial Activity of the Combined Leaf Extracts of Spiny Amaranth (Amaranthus spinosus) and Black Mulberry (Morus nigra) Against Escherichia Coli",
+      "investigators": "Trish Jane Bacelonia",
+      "school": "Vinzons Pilot High School",
+      "campus": null,
+      "level": "secondary"
+    },
+    {
+      "id": "s052",
+      "title": "Synergistic Antifungal Activity of Curcuma longa (turmeric) Extract and Cocos nucifera (coconut oil) against Trichophyton rubrum",
+      "investigators": "Rohana Solano, Neil John Naz",
+      "school": "Ago Medical and Education Center",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s053",
+      "title": "Allelopathic Evaluation of Pili (Canarium ovatum) Testa as a Potential Bio-herbicide Against Singapore Daisy (Sphagneticola trilobata)",
+      "investigators": "Amiel DC. Atole",
+      "school": "Central Bicol State University of Agriculture",
+      "campus": "Main Campus",
+      "level": "undergraduate"
+    },
+    {
+      "id": "s054",
+      "title": "A comparative Evaluation of Biological Effectiveness of Crude leaf Extracts from Neem (Azadirachta indica) and Atis (Annona squamosa) Leaves Against Subterranean Termites",
+      "investigators": "Jenny Cammalla",
+      "school": "Central Bicol State University of Agriculture",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s055",
+      "title": "Anthelmintic Potential of Creeping cucumber (Melothria pendula L. Leaf Ethanolic Extract Against Gastrointestinal Parasites in Sheep (Ovis aries)",
+      "investigators": "Mae Madel A. Bascuna",
+      "school": "Central Bicol State University of Agriculture",
+      "campus": "Main Campus",
+      "level": "undergraduate"
+    },
+    {
+      "id": "s056",
+      "title": "Production of Environmental Biocide from Water Hyacinth",
+      "investigators": "Nicko Naval",
+      "school": "Naga College Foundation",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s057",
+      "title": "Development of Carrageenan-Based Film Reinforced With Eggshell Powder for Sustainable Food Packaging Applications",
+      "investigators": "Alexa Mae Aguilar",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s058",
+      "title": "Prototype of freeze-dried fruits (Mulberry, Banana, and Papaya Fruits)",
+      "investigators": "Alexander P. Asor",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s059",
+      "title": "Degradation of Sodium Polyacrylate in Disposable, Diapers through UV Pre-Treatment and Oyster Mushroom (Pleurotus ostreatus)",
+      "investigators": "Alvin Delos Santos, Domelyn B. Arca, Jonathan JR. D. Gacer",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s060",
+      "title": "Genotoxicity and Cytotoxicity of Syzygium polycephaloides (Lipote) Leaf Extract on Root Meristem Cells of Onion (Allium cepa)",
+      "investigators": "Angelyn S. Pecaso, Christine Delfino, Aila Mae Molina",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s061",
+      "title": "Development and Characterization of Isoelectric-Precipitated Soluble Proteins from R. oligosporus-Fermented Coconut (Cocos nucifera L.) Pulp Residue",
+      "investigators": "Chlouie Anne, T. Narvato, Marianne Camacho, Mary Ann Gabane",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s062",
+      "title": "Ethnopharmacological and Phytochemical Analysis of Agusais Plant (Setaria palmifolia) Extract in Catagbacan, Goa, Camarines Sur",
+      "investigators": "Chona Agnas, Rhoda Lopez, Stephanie Mae Villegas",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s063",
+      "title": "Anti-angiogenic Potential of Synedrella nodiflora Ethanolic Extract via Chorioallantoic Membrane Assay",
+      "investigators": "Crissy Claro, Cristian Chavez, Elah Jen Dacuba",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s064",
+      "title": "Evaluating Water Quality Dynamics, Vegetative Growth, and Photosynthetic Pigment Responses of Selected Aquatic Macrophytes in Wastewater",
+      "investigators": "Cyruz Lehi D. Remetir, Carla Jane M. Clidoro",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s065",
+      "title": "Preliminary Identification and Electrical Performance Evaluation of Endemic Philippine Plants as Potential Natural Dye Sources for Dye-Sensitized Solar Cell (DSSCs)",
+      "investigators": "Daniel C. Credo, Anjelo P. Nery, Jhon Mar A. Villamater",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s066",
+      "title": "Phytochemical Profiling and Antifungal Potential of Galyang (Cyrtosperma merkusii) Petiole Extract Against Fusarium oxysporum",
+      "investigators": "Ferly Candelaria, Joan De Asas, Patricia Mae Pacis",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s067",
+      "title": "Phytochemical Composition, In-vitro Antihyperglycemic and Anti-inflammatory Activity of Ethanolic and Katmon (Dilennia philippinensis) Leaves and Fruit Extracts",
+      "investigators": "Jannah Plopenio, Myra Torres",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s068",
+      "title": "Physicochemical Characterization of Pleurotus ostreatus-fermented Coconut Pulp (Cocos nucifera L.) for Mycelium-based Biocomposite Packaging",
+      "investigators": "Justin C. Basilia",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s069",
+      "title": "Phytochemical Composition and In-vitro Anti-inflammatory, Antioxidant, and Antihyperglycemic Activity of Ethanolic Tagbak (Alpinia elegans (C. Presel) K.Schum.) Ethanolic Rhizome Extract",
+      "investigators": "Kaite Palmes",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s070",
+      "title": "Bactericidal Activity of Bucacao (Moeroris amara) Leaf Extract with Lemon (Citrus limon) Peel Essence in a Gel-based Hand Sanitizer Against Multi-resistant Skin Pathogens",
+      "investigators": "Lady Bless V. Encinas, Danica Joy P. Formalejo, Allen G. Bohayo",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s071",
+      "title": "Development of Nutrient-Enhanced Noodles from Rhizopus oligosporus-Fermented Coconut (Cocos nucifera L.) Pulp Composite Flour",
+      "investigators": "Laica B. Belleza, Alexa O. Barasona",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s072",
+      "title": "Enhanced Methane Production from Food Waste and Cow Manure through Co-Digestion with Sargassum Seaweed",
+      "investigators": "Mary Rose C. Camu, Ica Aliza C. Francisco, Romela D. Loria",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s073",
+      "title": "Effects of Chitosan and Orange Peel Pectin on Chilled African Sharptooth Catfish (Clarias Gariepinus, Burcchell 1842) Fillet",
+      "investigators": "Melanie De Vergara",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s074",
+      "title": "Toxicity Assessment of Pachystachys lutea Hydroethanolic Extract on the Growth Patterns and Morphology of Drosophilia melanogaster",
+      "investigators": "Neil Christian M. Aguilar, Celine P. Araojo, Lovely Joy L. Boloy",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s075",
+      "title": "Proximate Consumption, Water Activity and Sensory Analysis of Yema Incorporated by Sea Almond Nut",
+      "investigators": "Piolo M. Salvador",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s076",
+      "title": "Cytotoxicity and Teratogenicity Effect of Namo (Dioscorea hispida) Extract on Danio rerio (Zebra fish)",
+      "investigators": "Riza A. Marbeda, Adrian B. Bermudo",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s077",
+      "title": "Anti-angiogenic Properties of Digitaria ciliaris Ethanolic Extracts Using Chick Chorioallantoic Membrane (CAM) Assay",
+      "investigators": "Sharina Mae Rabano, John Rafael Valencia, Althea Alarcon",
+      "school": "Partido State University",
+      "campus": null,
+      "level": "undergraduate"
+    },
+    {
+      "id": "s078",
+      "title": "Microplastic Pollution in the Coastal Seawater of Pasacao, Camarines Sur",
+      "investigators": "Ferni Martin C. Barbosa",
+      "school": "Central Bicol State University of Agriculture",
+      "campus": null,
+      "level": "graduate"
+    },
+    {
+      "id": "s079",
+      "title": "Impact of Solid-state Fermentation by Rhizopus oligosporus on the Composition and Physicochemical Properties of Coconut Pulp Flour (Cocos nucifera L.)",
+      "investigators": "Christine B. Bongay",
+      "school": "De La Salle University",
+      "campus": "Main Campus",
+      "level": "graduate"
+    },
+    {
+      "id": "s080",
+      "title": "Comparison on The Level of Efficacy of Two Species of Turmeric (Curcuma) Against Candida albicans: An In Vitro Study",
+      "investigators": "Grechen Barsatan",
+      "school": "University of Nueva Caceres",
+      "campus": null,
+      "level": "graduate"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "valerie",
+      "school": "Philippine Science High School – Bicol Region Campus",
+      "speakers": "Valerie",
+      "level": "secondary",
+      "file": "valerie",
+      "note": "Secondary school",
+      "seal": null
+    },
+    {
+      "id": "pshs-ante",
+      "school": "Philippine Science High School – Bicol Region Campus",
+      "speakers": "Akeela Lynn Ante, Majella Angel D. Dulay, and Jhazlyn V. Niebres",
+      "level": "secondary",
+      "file": "pshs-ante",
+      "seal": null
+    },
+    {
+      "id": "san-rafael-group",
+      "school": "San Rafael National High School",
+      "speakers": "Mendoza, Pesimo, Pongpong, and Sotto",
+      "level": "secondary",
+      "file": "san-rafael-group",
+      "seal": null
+    },
+    {
+      "id": "yuri",
+      "school": "San Rafael National High School",
+      "speakers": "Yuri C. Rodriguez",
+      "level": "secondary",
+      "file": "yuri",
+      "seal": null
+    },
+    {
+      "id": "basud",
+      "school": "Basud National High School",
+      "speakers": "Camus, Pacheca, and Datul",
+      "level": "secondary",
+      "file": "basud",
+      "seal": "/seals/basud-nhs.png"
+    },
+    {
+      "id": "beria",
+      "school": "Daraga National High School",
+      "speakers": "Justin Jared Beria",
+      "level": "secondary",
+      "file": "beria",
+      "seal": "/seals/daraga-nhs.png"
+    },
+    {
+      "id": "daraga-group",
+      "school": "Daraga National High School",
+      "speakers": "Anave, Alfonso, and Anonuevo",
+      "level": "secondary",
+      "file": "daraga-group",
+      "seal": "/seals/daraga-nhs.png"
+    },
+    {
+      "id": "atole",
+      "school": "Central Bicol State University of Agriculture",
+      "speakers": "Amiel DC. Atole",
+      "level": "undergraduate",
+      "campus": "Main Campus",
+      "file": "atole",
+      "seal": null
+    },
+    {
+      "id": "sipocot-1",
+      "school": "Central Bicol State University of Agriculture",
+      "speakers": "Sipocot Campus, video 1",
+      "level": "undergraduate",
+      "campus": "Sipocot Campus",
+      "file": "sipocot-1",
+      "seal": null
+    },
+    {
+      "id": "sipocot-2",
+      "school": "Central Bicol State University of Agriculture",
+      "speakers": "Sipocot Campus, video 2",
+      "level": "undergraduate",
+      "campus": "Sipocot Campus",
+      "file": "sipocot-2",
+      "seal": null
+    },
+    {
+      "id": "de-vergara",
+      "school": "Partido State University",
+      "speakers": "Alexa De Vergara",
+      "level": "undergraduate",
+      "campus": "Sangay Campus",
+      "file": "de-vergara",
+      "seal": "/seals/parsu.png"
+    },
+    {
+      "id": "plopenio",
+      "school": "Partido State University",
+      "speakers": "Jannah Plopenio",
+      "level": "undergraduate",
+      "file": "plopenio",
+      "seal": "/seals/parsu.png"
+    },
+    {
+      "id": "torres",
+      "school": "Partido State University",
+      "speakers": "Myra Torres",
+      "level": "undergraduate",
+      "file": "torres",
+      "seal": "/seals/parsu.png"
+    },
+    {
+      "id": "palmes",
+      "school": "Partido State University",
+      "speakers": "Kaite Palmes",
+      "level": "undergraduate",
+      "file": "palmes",
+      "seal": "/seals/parsu.png"
+    },
+    {
+      "id": "gacer",
+      "school": "Partido State University",
+      "speakers": "Gacer and colleagues",
+      "level": "undergraduate",
+      "file": "gacer",
+      "seal": "/seals/parsu.png"
+    },
+    {
+      "id": "barbosa",
+      "school": "Central Bicol State University of Agriculture",
+      "speakers": "Ferni Martin C. Barbosa",
+      "level": "graduate",
+      "file": "barbosa",
+      "seal": null
+    }
+  ]
+}
