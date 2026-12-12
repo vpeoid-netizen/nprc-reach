@@ -2,15 +2,18 @@ import { drivePreviewUrl } from "../driveIds"
 
 export function DriveFrame({ file, title, className }: { file: string; title: string; className?: string }) {
   return (
-    <iframe
-      className={className ?? "aspect-video w-full bg-navy"}
-      src={drivePreviewUrl(file)}
-      title={title}
-      allow="autoplay; fullscreen; encrypted-media"
-      allowFullScreen
-      referrerPolicy="no-referrer-when-downgrade"
-      sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox"
-    />
+    <div className={`relative overflow-hidden ${className ?? "aspect-video w-full bg-navy"}`}>
+      <iframe
+        className="absolute inset-0 h-full w-full"
+        src={drivePreviewUrl(file)}
+        title={title}
+        allow="autoplay; fullscreen; encrypted-media"
+        allowFullScreen
+        referrerPolicy="no-referrer-when-downgrade"
+        sandbox="allow-scripts allow-same-origin allow-presentation"
+      />
+      <span aria-hidden="true" className="absolute top-0 right-0 z-10 h-14 w-14" />
+    </div>
   )
 }
 
