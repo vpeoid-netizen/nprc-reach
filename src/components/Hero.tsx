@@ -92,26 +92,26 @@ export function Hero() {
           <motion.p {...rise(0)} className="text-sm font-semibold tracking-[0.16em] text-blue-100 uppercase">
             Partido State University
           </motion.p>
-          <motion.ul {...rise(0.04)} className="mt-5 flex items-center gap-3">
-            <li className="rounded-2xl bg-white p-1.5">
+          <motion.ul {...rise(0.04)} className="mt-5 flex items-center gap-4">
+            <li>
               <img
                 src="/seals/parsu-seal.png"
                 alt="Partido State University"
-                className="h-16 w-16 object-contain sm:h-20 sm:w-20"
+                className="h-16 w-16 object-contain [filter:drop-shadow(0_0_1px_white)_drop-shadow(0_2px_8px_rgb(8_36_63_/_0.9))] sm:h-20 sm:w-20"
               />
             </li>
-            <li className="rounded-2xl bg-white p-1.5">
+            <li>
               <img
                 src="/seals/nprc.png"
                 alt="Natural Products Research Center"
-                className="h-16 w-16 object-contain sm:h-20 sm:w-20"
+                className="h-16 w-16 object-contain [filter:drop-shadow(0_0_1px_white)_drop-shadow(0_2px_8px_rgb(8_36_63_/_0.9))] sm:h-20 sm:w-20"
               />
             </li>
-            <li className="rounded-2xl bg-white p-1.5">
+            <li>
               <img
                 src="/seals/laboratory.png"
                 alt="Bioassay and Potential Drug Screening Research Laboratory"
-                className="h-16 w-16 object-contain sm:h-20 sm:w-20"
+                className="h-16 w-16 object-contain [filter:drop-shadow(0_0_1px_white)_drop-shadow(0_2px_8px_rgb(8_36_63_/_0.9))] sm:h-20 sm:w-20"
               />
             </li>
           </motion.ul>
