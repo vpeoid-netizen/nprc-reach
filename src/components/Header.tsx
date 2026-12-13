@@ -25,8 +25,8 @@ export function Header() {
             <span className="block font-display text-2xl font-semibold tracking-tight text-navy">
               REACH
             </span>
-            <span className="hidden text-xs font-medium tracking-wide text-muted sm:block">
-              Shared laboratory access
+            <span className="hidden text-[11px] leading-tight font-medium tracking-wide text-muted sm:block">
+              Research Equity, Accessibility, and Collaborative Hub
             </span>
           </span>
         </a>
