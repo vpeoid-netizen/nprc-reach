@@ -4,6 +4,7 @@ const links = [
   { href: "#schools", label: "Schools" },
   { href: "#voices", label: "Voices" },
   { href: "#studies", label: "Studies" },
+  { href: "#awards", label: "Awards" },
   { href: "#laboratory", label: "Laboratory" },
   { href: "#updates", label: "Updates" },
   { href: "#about", label: "About" },

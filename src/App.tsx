@@ -1,5 +1,6 @@
 import { useState } from "react"
 import { About } from "./components/About"
+import { Awards } from "./components/Awards"
 import { FacebookFeed } from "./components/FacebookFeed"
 import { Film } from "./components/Film"
 import { Footer } from "./components/Footer"
@@ -35,6 +36,7 @@ export default function App() {
         <Schools onShowStudies={showSchool} />
         <Testimonials />
         <Studies school={school} level={level} onSchool={setSchool} onLevel={setLevel} />
+        <Awards />
         <Film />
         <FacebookFeed />
         <About />
