@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 import { motion, useReducedMotion } from "motion/react"
 
 const stats = [
-  { value: 1939, label: "Clients served in 2025" },
+  { value: 1939, label: "Clients served since 2025" },
   { value: 80, label: "Investigations supported" },
   { value: 18, label: "Educational institutions" },
   { value: 17, label: "Outside Partido State University" },

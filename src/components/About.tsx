@@ -57,7 +57,7 @@ export function About() {
           <article className="rounded-2xl border border-line p-6">
             <h3 className="font-display text-2xl font-semibold text-navy">The public university</h3>
             <p className="mt-2 text-muted">
-              A specialized facility now serves past its own gates. In 2025 it received 1,939 clients. The
+              A specialized facility now serves past its own gates. Since 2025 it has received 1,939 clients. The
               service continues under the institutionalized center.
             </p>
           </article>
