@@ -11,15 +11,15 @@ const photographs = [
   { src: "/laboratory/07.jpg", caption: "Students watch work inside a biosafety cabinet." },
   { src: "/laboratory/08.jpg", caption: "Students prepare plant material at the sink." },
   { src: "/laboratory/09.jpg", caption: "Students strain a plant extract through cloth." },
-  { src: "/laboratory/10.jpg", caption: "Students handle samples along the laboratory bench." },
-  { src: "/laboratory/11.jpg", caption: "Two students work over a sample at the bench." },
+  { src: "/laboratory/10.jpg", caption: "Students handle samples in the laboratory." },
+  { src: "/laboratory/11.jpg", caption: "Two students work over a sample in the laboratory." },
   { src: "/laboratory/12.jpg", caption: "Students gather at the fume hood." },
   { src: "/laboratory/13.jpg", caption: "A student reads results on a spectrophotometer." },
   { src: "/laboratory/14.jpg", caption: "A student runs a distillation." },
   { src: "/laboratory/15.jpg", caption: "A student draws off a separated extract." },
   { src: "/laboratory/16.jpg", caption: "A student records a reading from the balance." },
   { src: "/laboratory/17.jpg", caption: "A student works with tubes of ethanolic galyang extract." },
-  { src: "/laboratory/18.jpg", caption: "Students prepare samples at the bench." },
+  { src: "/laboratory/18.jpg", caption: "Students prepare samples in the laboratory." },
   { src: "/laboratory/19.jpg", caption: "Students examine a culture plate beside stacked dishes." },
   { src: "/laboratory/20.jpg", caption: "Students record notes at the fume hood." },
 ]
@@ -58,7 +58,7 @@ export function Film() {
       </div>
       <div className="bg-mist">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
-          <p className="text-sm font-semibold tracking-[0.16em] text-primary uppercase">At the bench</p>
+          <p className="text-sm font-semibold tracking-[0.16em] text-primary uppercase">In the laboratory</p>
           <h2 className="mt-3 max-w-3xl font-display text-4xl font-semibold text-navy sm:text-5xl">
             Students conducting studies
           </h2>
