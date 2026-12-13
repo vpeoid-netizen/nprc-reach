@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react"
-import { useReducedMotion } from "motion/react"
 
 export const facebookPage = "https://www.facebook.com/ParSUNPRC"
 
@@ -16,7 +15,6 @@ type Card = {
 const intervalMs = 10_000
 
 export function FacebookFeed() {
-  const reduce = useReducedMotion()
   const [cards, setCards] = useState<Card[]>([])
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
@@ -45,12 +43,12 @@ export function FacebookFeed() {
   }, [])
 
   useEffect(() => {
-    if (reduce || paused || cards.length < 2) return
+    if (paused || cards.length < 2) return
     const timer = window.setInterval(() => {
       setIndex((current) => (current + 1) % cards.length)
     }, intervalMs)
     return () => window.clearInterval(timer)
-  }, [cards.length, paused, reduce])
+  }, [cards.length, paused])
 
   const active = cards[index]
 
@@ -92,18 +90,10 @@ export function FacebookFeed() {
         ) : null}
 
         {active ? (
-          <div
-            className="mt-10"
-            onMouseEnter={() => setPaused(true)}
-            onMouseLeave={() => setPaused(false)}
-            onFocus={() => setPaused(true)}
-            onBlur={(event) => {
-              if (!event.currentTarget.contains(event.relatedTarget)) setPaused(false)
-            }}
-          >
+          <div className="mt-10">
             <div className="overflow-hidden rounded-3xl border border-line bg-mist">
               <div
-                className="flex transition-transform duration-500 ease-out motion-reduce:transition-none"
+                className="flex transition-transform duration-500 ease-out"
                 style={{ transform: `translateX(-${index * 100}%)` }}
               >
                 {cards.map((card, cardIndex) => (
@@ -151,7 +141,7 @@ export function FacebookFeed() {
             </div>
 
             <div className="mt-4 h-1 overflow-hidden rounded-full bg-line" aria-hidden="true">
-              {!reduce && !paused ? (
+              {!paused ? (
                 <div key={index} className="feed-progress h-full bg-primary" />
               ) : (
                 <div className="h-full w-full bg-primary/40" />
@@ -178,11 +168,11 @@ export function FacebookFeed() {
                 </button>
                 <button
                   type="button"
-                  aria-pressed={paused || Boolean(reduce)}
+                  aria-pressed={paused}
                   onClick={() => setPaused((value) => !value)}
                   className="inline-flex min-h-11 cursor-pointer items-center rounded-full border border-line px-4 text-sm font-semibold text-navy hover:bg-mist"
                 >
-                  {paused || reduce ? "Play" : "Pause"}
+                  {paused ? "Play" : "Pause"}
                 </button>
               </div>
               <p className="text-sm font-semibold text-muted" aria-live="polite">
