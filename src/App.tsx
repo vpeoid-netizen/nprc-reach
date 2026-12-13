@@ -38,8 +38,8 @@ export default function App() {
         <Studies school={school} level={level} onSchool={setSchool} onLevel={setLevel} />
         <Awards />
         <Film />
-        <FacebookFeed />
         <About />
+        <FacebookFeed />
       </main>
       <Footer />
     </>

@@ -57,12 +57,12 @@ export function FacebookFeed() {
   }
 
   return (
-    <section id="updates" className="scroll-mt-20 border-y border-line bg-white">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div className="max-w-3xl">
-            <p className="text-sm font-semibold tracking-[0.16em] text-primary uppercase">Facebook</p>
-            <h2 className="mt-3 font-display text-4xl font-semibold text-navy sm:text-5xl">
+    <section id="updates" className="scroll-mt-20 border-t border-line bg-white">
+      <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">Facebook</p>
+            <h2 className="mt-1 font-display text-2xl font-semibold text-navy sm:text-3xl">
               Photos and articles from the center
             </h2>
           </div>
@@ -78,20 +78,20 @@ export function FacebookFeed() {
         </div>
 
         {status === "loading" ? (
-          <p className="mt-10 rounded-2xl bg-mist px-5 py-10 text-muted" role="status">
+          <p className="mt-4 rounded-2xl bg-mist px-4 py-4 text-sm text-muted" role="status">
             Loading the latest posts…
           </p>
         ) : null}
 
         {status === "error" ? (
-          <p className="mt-10 rounded-2xl bg-mist px-5 py-10 text-muted" role="status">
+          <p className="mt-4 rounded-2xl bg-mist px-4 py-4 text-sm text-muted" role="status">
             The latest posts could not be loaded just now. The Facebook page is still open at the link above.
           </p>
         ) : null}
 
         {active ? (
-          <div className="mt-10">
-            <div className="overflow-hidden rounded-3xl border border-line bg-mist">
+          <div className="mt-4">
+            <div className="overflow-hidden rounded-2xl border border-line bg-mist">
               <div
                 className="flex transition-transform duration-500 ease-out"
                 style={{ transform: `translateX(-${index * 100}%)` }}
@@ -99,7 +99,7 @@ export function FacebookFeed() {
                 {cards.map((card, cardIndex) => (
                   <article
                     key={card.id}
-                    className="grid w-full shrink-0 lg:grid-cols-[1.15fr_0.85fr]"
+                    className="grid w-full shrink-0 sm:grid-cols-[10.5rem_1fr]"
                     aria-hidden={cardIndex === index ? undefined : true}
                   >
                     <a href={card.href} target="_blank" rel="noreferrer" className="block bg-navy">
@@ -107,30 +107,30 @@ export function FacebookFeed() {
                         <img
                           src={card.image}
                           alt=""
-                          className="aspect-[4/3] h-full w-full object-cover lg:aspect-auto lg:min-h-[26rem]"
+                          className="h-32 w-full object-cover sm:h-full sm:max-h-36"
                         />
                       ) : (
-                        <div className="flex aspect-[4/3] items-center justify-center px-8 text-center font-display text-3xl text-white lg:min-h-[26rem]">
+                        <div className="flex h-32 items-center justify-center px-3 text-center text-sm font-semibold text-white sm:h-full">
                           {card.title}
                         </div>
                       )}
                     </a>
-                    <div className="flex flex-col justify-between gap-6 p-6 sm:p-8">
+                    <div className="flex flex-col justify-between gap-2 p-3 sm:p-4">
                       <div>
-                        <p className="text-sm font-semibold tracking-wide text-primary uppercase">
+                        <p className="text-xs font-semibold tracking-wide text-primary uppercase">
                           {card.kind === "article" ? "Article" : "Photograph"}
                           {card.when ? ` · ${card.when}` : ""}
                         </p>
-                        <h3 className="mt-3 font-display text-3xl leading-tight font-semibold text-navy">
+                        <h3 className="mt-1 line-clamp-2 font-display text-lg leading-snug font-semibold text-navy">
                           {card.title}
                         </h3>
-                        {card.excerpt ? <p className="mt-4 text-muted">{card.excerpt}</p> : null}
+                        {card.excerpt ? <p className="mt-1 line-clamp-2 text-sm text-muted">{card.excerpt}</p> : null}
                       </div>
                       <a
                         href={card.href}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex min-h-11 items-center font-semibold text-primary hover:underline"
+                        className="inline-flex min-h-11 items-center text-sm font-semibold text-primary hover:underline"
                       >
                         Open on Facebook
                       </a>
@@ -180,7 +180,7 @@ export function FacebookFeed() {
               </p>
             </div>
 
-            <div className="mt-4 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Facebook posts">
+            <div className="mt-3 flex gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Facebook posts">
               {cards.map((card, cardIndex) => {
                 const selected = cardIndex === index
                 return (
@@ -190,7 +190,7 @@ export function FacebookFeed() {
                     role="tab"
                     aria-selected={selected}
                     onClick={() => setIndex(cardIndex)}
-                    className={`h-16 w-24 shrink-0 cursor-pointer overflow-hidden rounded-xl border ${
+                    className={`h-11 w-16 shrink-0 cursor-pointer overflow-hidden rounded-lg border ${
                       selected ? "border-primary ring-2 ring-primary" : "border-line"
                     }`}
                   >
