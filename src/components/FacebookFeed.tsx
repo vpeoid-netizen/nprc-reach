@@ -26,7 +26,7 @@ export function FacebookFeed() {
     let cancel = false
     async function load() {
       try {
-        const response = await fetch("/api/facebook")
+        const response = await fetch("/facebook.json")
         if (!response.ok) throw new Error("The Facebook feed did not load")
         const data = (await response.json()) as { cards?: Card[] }
         const next = (data.cards ?? []).slice(0, 10)
@@ -39,10 +39,8 @@ export function FacebookFeed() {
       }
     }
     void load()
-    const poll = window.setInterval(() => void load(), 60_000)
     return () => {
       cancel = true
-      window.clearInterval(poll)
     }
   }, [])
 
@@ -69,10 +67,6 @@ export function FacebookFeed() {
             <h2 className="mt-3 font-display text-4xl font-semibold text-navy sm:text-5xl">
               Photos and articles from the center
             </h2>
-            <p className="mt-4 text-lg text-muted">
-              Ten cards from the public page of the Natural Products Research Center. A new card comes forward
-              every 10 seconds, and the set refreshes when the page has a new post.
-            </p>
           </div>
           <a
             href={facebookPage}
@@ -121,7 +115,7 @@ export function FacebookFeed() {
                     <a href={card.href} target="_blank" rel="noreferrer" className="block bg-navy">
                       {card.image ? (
                         <img
-                          src={`/api/facebook-image?src=${encodeURIComponent(card.image)}`}
+                          src={card.image}
                           alt=""
                           className="aspect-[4/3] h-full w-full object-cover lg:aspect-auto lg:min-h-[26rem]"
                         />
@@ -212,7 +206,7 @@ export function FacebookFeed() {
                   >
                     {card.image ? (
                       <img
-                        src={`/api/facebook-image?src=${encodeURIComponent(card.image)}`}
+                        src={card.image}
                         alt=""
                         className="h-full w-full object-cover"
                       />
