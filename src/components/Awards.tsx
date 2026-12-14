@@ -13,7 +13,7 @@ export function Awards() {
           that work.
         </p>
 
-        <ul className="mt-10 grid gap-8 lg:grid-cols-2">
+        <ul className="mt-10 grid gap-6 lg:grid-cols-3">
           {awards.map((award) => (
             <li key={award.id} className="overflow-hidden rounded-3xl border border-line bg-mist">
               <img src={award.image} alt="" className="aspect-square w-full object-cover" />
